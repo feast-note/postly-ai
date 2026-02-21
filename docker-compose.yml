@@ -1,0 +1,14 @@
+services:
+  postly-ai-api:
+    build: .
+    image: postly-ai-api:v0.1.0
+    restart: unless-stopped
+    container_name: postly-ai-api
+    ports:
+      - "8000:8000"
+    environment:
+      - TZ=Asia/Seoul
+    env_file:
+      - .env
+    volumes:
+      - ./app:/code/app

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.python-version
+
+# Environment
+.env
+
+# Logs
+app/logs/
+
+# IDE
+.vscode/
+.idea/
+
+# uv
+.uv/
+
+# Docker
+.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db
